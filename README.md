@@ -1,6 +1,6 @@
 # DiCal on MMLU
 
-A minimal implementation of DiCal for Qwen3.5-9B on the 57 subjects of MMLU. It compares the pretrained and post-trained checkpoints of the same backbone. [MMLU](https://huggingface.co/datasets/cais/mmlu) · [Base checkpoint](https://huggingface.co/Qwen/Qwen3.5-9B-Base) · [Post-trained checkpoint](https://huggingface.co/Qwen/Qwen3.5-9B)
+Official implementation of TMLR paper [DiCal: Disagreement-Informed Confidence Calibration for Post-Trained LLMs](https://openreview.net/forum?id=3VNodZn5bd&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DTMLR%2FAuthors%23your-submissions)). It compares the pretrained and post-trained checkpoints of the same backbone. [MMLU](https://huggingface.co/datasets/cais/mmlu) · [Base checkpoint](https://huggingface.co/Qwen/Qwen3.5-9B-Base) · [Post-trained checkpoint](https://huggingface.co/Qwen/Qwen3.5-9B)
 
 ## Run
 
